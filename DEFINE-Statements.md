@@ -1,0 +1,1 @@
+DEFINE Statements can be decorated with a JavaDoc setup to provide the plugin with type information which the ODT language itself doesn't support. This will help you make commands and queries more specific and type-check calls to the statements.
